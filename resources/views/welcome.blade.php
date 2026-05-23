@@ -1,1 +1,1 @@
-@include('kelola.tambah')
+@include('kelola.pendapatan')

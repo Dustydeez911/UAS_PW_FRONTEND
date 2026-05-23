@@ -272,7 +272,7 @@
             <a href="service.php" class="menu-link"><i class="bi bi-tools"></i> Area Service</a>
             <a href="ulasan.php" class="menu-link"><i class="bi bi-chat-left-text-fill"></i> Lihat Ulasan</a>
             <a href="laporan.php" class="menu-link"><i class="bi bi-file-earmark-bar-graph-fill"></i> Laporan</a>
-            <a href="pendapatan.php" class="menu-link active"><i class="bi bi-cash-coin"></i> Pendapatan</a>
+            <a href="pembaruan_info.php" class="menu-link"><i class="bi bi-megaphone-fill"></i> Pembaruan Info</a>
             <hr>
             <a href="#" class="menu-link text-danger"><i class="bi bi-box-arrow-right"></i> Keluar</a>
         </div>
